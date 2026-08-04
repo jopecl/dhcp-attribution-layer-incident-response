@@ -1,0 +1,6 @@
+# OS / editor
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+*.tmp
